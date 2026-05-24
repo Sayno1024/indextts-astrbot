@@ -1,0 +1,34 @@
+[project]
+name = "indextts-astrbot"
+version = "1.0.0"
+description = "IndexTTS2 OpenAI-compatible TTS server with auto emotion detection for AstrBot"
+requires-python = ">=3.10"
+dependencies = [
+    "mlx>=0.18.0",
+    "numpy>=1.24.0",
+    "sentencepiece>=0.2.0",
+    "soundfile>=0.12.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.65.0",
+    "huggingface-hub>=0.20.0",
+    "wetext>=0.1.2",
+    "psutil>=7.2.2",
+    "bigvgan>=2.4.1",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
+    "pydantic>=2.0.0",
+    "librosa>=0.10.0",
+]
+
+[project.optional-dependencies]
+convert = [
+    "torch>=2.0.0",
+    "torchaudio>=2.0.0",
+]
+v2 = [
+    "torch>=2.0.0",
+    "torchaudio>=2.0.0",
+    "transformers>=4.40.0",
+    "safetensors>=0.4.0",
+    "omegaconf>=2.3.0",
+]

@@ -1,0 +1,4 @@
+name: indextts_launcher
+desc: 启动/停止本地 IndexTTS2 语音合成服务（基于 MLX）。启动后可在 OpenAI TTS 配置中填入 http://localhost:8210/v1 使用。
+author: user
+version: 1.0.0
